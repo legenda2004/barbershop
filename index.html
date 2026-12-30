@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ru" data-type="place">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="page-type" content="place" />
+  <meta name="site-kind" content="other" />
+  <meta name="page-kind" content="place" />
+  <title>KINGSLEY — Мужской клуб и барбершоп</title>
+  <meta name="description" content="KINGSLEY — премиальный барбершоп и мужской клуб. Точные стрижки, королевское бритьё, 3D-подбор стиля и медленный сервис без суеты." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="KINGSLEY — На главную">
+        <span class="brand-mark">K</span>
+        <span class="brand-name">KINGSLEY</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#philosophy" class="nav-link">Клуб</a>
+        <a href="#services" class="nav-link">Услуги</a>
+        <a href="#configurator" class="nav-link">3D-Подбор</a>
+        <a href="#barbers" class="nav-link">Мастера</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary open-booking-btn" data-service="Мужская стрижка">
+          Записаться
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Мобильная навигация">
+      <a href="#philosophy" class="mobile-nav-link">Клуб</a>
+      <a href="#services" class="mobile-nav-link">Услуги</a>
+      <a href="#configurator" class="mobile-nav-link">3D-Подбор</a>
+      <a href="#barbers" class="mobile-nav-link">Мастера</a>
+      <button type="button" class="btn btn-primary open-booking-btn" data-service="Мужская стрижка">
+        Записаться
+      </button>
+    </nav>
+  </div>
+
+  <main>
+    <!-- 1. HERO WITH 3D WEBGL -->
+    <section class="hero" id="hero">
+      <canvas id="hero-3d-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-content">
+        <div class="hero-eyebrow" data-enter>
+          <span class="eyebrow-line"></span>
+          <span>Хамовники · Москва · Только по записи</span>
+        </div>
+        <h1 class="hero-title" data-enter>
+          Точность.<br />
+          Характер.<br />
+          <span>Ритуал.</span>
+        </h1>
+        <p class="hero-subtitle" data-enter>
+          Мужской клуб и барбершоп архитектурного минимализма. Безупречные фейды, опасная бритва, виски-бар и атмосфера закрытого пространства.
+        </p>
+        <div class="hero-cta-group" data-enter>
+          <button type="button" class="btn btn-primary btn-lg open-booking-btn" data-service="Стрижка + Борода">
+            Забронировать кресло
+          </button>
+          <a href="#configurator" class="btn btn-ghost btn-lg">
+            Подобрать стиль
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PHILOSOPHY -->
+    <section class="section philosophy" id="philosophy">
+      <div class="container">
+        <div class="philosophy-grid">
+          <div class="reveal-up">
+            <span class="section-tag">01 / Клуб</span>
+            <h2 class="section-title">Ремесло без суеты</h2>
+          </div>
+          <div class="reveal-up">
+            <p class="lead-text">
+              В KINGSLEY каждый визит — это 60–90 минут личного времени. Мы работаем с геометрией черепа, текстурой волос и подбираем форму, которая сохраняет чёткий силуэт даже через три недели.
+            </p>
+            <div class="metrics-row">
+              <div class="metric-item">
+                <span class="metric-value">04</span>
+                <span class="metric-label">приватных кресла</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">100%</span>
+                <span class="metric-label">стерильность и уход</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">4.9</span>
+                <span class="metric-label">рейтинг гостей</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SERVICES -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-tag">02 / Услуги</span>
+            <h2 class="section-title">Меню груминга</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Категории услуг">
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true">Все</button>
+            <button type="button" class="filter-pill" data-filter="hair" role="tab" aria-selected="false">Стрижки</button>
+            <button type="button" class="filter-pill" data-filter="beard" role="tab" aria-selected="false">Борода</button>
+            <button type="button" class="filter-pill" data-filter="combo" role="tab" aria-selected="false">Комплексы</button>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card tilt-card reveal-up" data-category="hair">
+            <div class="service-card-top">
+              <span class="service-duration">60 мин</span>
+              <span class="service-price">3 500 ₽</span>
+            </div>
+            <h3 class="service-title">Архитектурная стрижка</h3>
+            <p class="service-desc">
+              Индивидуальный подбор формы, мытьё головы с массажем, точная работа ножницами и машинкой, укладка.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Архитектурная стрижка">
+              Выбрать →
+            </button>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" data-category="beard">
+            <div class="service-card-top">
+              <span class="service-duration">45 мин</span>
+              <span class="service-price">2 500 ₽</span>
+            </div>
+            <h3 class="service-title">Королевское бритьё</h3>
+            <p class="service-desc">
+              Распаривание горячим полотенцем с эфирным маслом эвкалипта, бритьё опасной бритвой и успокаивающий бальзам.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Королевское бритьё">
+              Выбрать →
+            </button>
+          </article>
+
+          <article class="service-card tilt-card reveal-up" data-category="combo">
+            <div class="service-card-top">
+              <span class="service-duration">90 мин</span>
+              <span class="service-price">5 200 ₽</span>
+            </div>
+            <h3 class="service-title">Полный ритуал Kingsley</h3>
+            <p class="service-desc">
+              Архитектурная стрижка, моделирование бороды с распариванием, уход за кожей лица и напиток из бара.
+            </p>
+            <button type="button" class="service-link open-booking-btn" data-service="Полный ритуал Kingsley">
+              Выбрать →
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. INTERACTIVE 3D STYLE CONFIGURATOR -->
+    <section class="section configurator" id="configurator">
+      <div class="container">
+        <div class="configurator-shell reveal-up">
+          <div class="configurator-info">
+            <span class="section-tag">03 / Интерактивный инструмент</span>
+            <h2 class="section-title">Конструктор стиля</h2>
+            <p class="configurator-lead">
+              Выберите направление стрижки и дополнительные опции — мы сразу рассчитаем время и стоимость визита.
+            </p>
+
+            <div class="config-controls">
+              <div class="control-group">
+                <label class="control-label">Направление</label>
+                <div class="segmented-control" id="style-control">
+                  <button type="button" class="seg-btn active" data-style="fade">Скин-фейд</button>
+                  <button type="button" class="seg-btn" data-style="classic">Классика</button>
+                  <button type="button" class="seg-btn" data-style="crop">Кроп / Текстура</button>
+                </div>
+              </div>
+
+              <div class="control-group">
+                <label class="control-label">Дополнительно</label>
+                <div class="addon-checks">
+                  <label class="check-pill">
+                    <input type="checkbox" id="addon-beard" value="1800" data-time="30" />
+                    <span>Моделирование бороды (+1 800 ₽)</span>
+                  </label>
+                  <label class="check-pill">
+                    <input type="checkbox" id="addon-camo" value="1500" data-time="20" />
+                    <span>Тонирование седины (+1 500 ₽)</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="configurator-preview tilt-card">
+            <div class="preview-badge">Ваш сет</div>
+            <h3 class="preview-title" id="rec-title">Скин-фейд</h3>
+            <p class="preview-desc" id="rec-desc">
+              Чистый переход от нуля с акцентом на чёткую геометрию и быструю укладку.
+            </p>
+            <div class="preview-meta">
+              <div>
+                <span class="meta-label">Время</span>
+                <strong class="meta-val" id="rec-duration">60 мин</strong>
+              </div>
+              <div>
+                <span class="meta-label">Итого</span>
+                <strong class="meta-val" id="rec-price">3 500 ₽</strong>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-full open-booking-btn" id="rec-book-btn" data-service="Скин-фейд">
+              Записаться на этот сет
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BARBERS -->
+    <section class="section barbers" id="barbers">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <div>
+            <span class="section-tag">04 / Команда</span>
+            <h2 class="section-title">Топ-барберы</h2>
+          </div>
+        </div>
+
+        <div class="barbers-grid">
+          <article class="barber-card tilt-card reveal-up">
+            <div class="barber-avatar">АГ</div>
+            <h3 class="barber-name">Артём Громов</h3>
+            <p class="barber-role">Шеф-барбер</p>
+            <p class="barber-bio">9 лет опыта. Специализируется на классических формах и работе опасной бритвой.</p>
+          </article>
+
+          <article class="barber-card tilt-card reveal-up">
+            <div class="barber-avatar">ДР</div>
+            <h3 class="barber-name">Денис Романов</h3>
+            <p class="barber-role">Топ-барбер</p>
+            <p class="barber-bio">Эксперт по скин-фейдам, текстурным кропам и сложным типам волос.</p>
+          </article>
+
+          <article class="barber-card tilt-card reveal-up">
+            <div class="barber-avatar">ИВ</div>
+            <h3 class="barber-name">Илья Волков</h3>
+            <p class="barber-role">Старший барбер</p>
+            <p class="barber-bio">Мастер архитектуры бороды и удлинённых мужских стрижек.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <span class="brand-name">KINGSLEY</span>
+        <p>Москва, Хамовники · Ежедневно 10:00 – 22:00</p>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:club@kingsley-barber.example">club@kingsley-barber.example</a>
+        <span>© 2026 KINGSLEY Barber Club</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOOKING MODAL -->
+  <div class="modal-backdrop" id="booking-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Закрыть окно">✕</button>
+      <span class="section-tag">Бронирование</span>
+      <h2 class="modal-title" id="modal-title">Запись в кресло</h2>
+      <form id="booking-form" class="booking-form">
+        <div class="form-group">
+          <label for="booking-service">Услуга / Сет</label>
+          <input type="text" id="booking-service" name="service" readonly />
+        </div>
+        <div class="form-group">
+          <label for="booking-name">Ваше имя</label>
+          <input type="text" id="booking-name" name="name" placeholder="Например, Александр" required />
+        </div>
+        <div class="form-group">
+          <label for="booking-contact">Контакт</label>
+          <input type="text" id="booking-contact" name="contact" placeholder="Telegram или email" required />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Подтвердить запись</button>
+      </form>
+      <div class="booking-success" id="booking-success" hidden>
+        <h3>Кресло забронировано</h3>
+        <p>Администратор свяжется с вами в ближайшее время для уточнения времени.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
